@@ -25,7 +25,7 @@
   "scripts": {
     "clean": "rimraf dist",
     "build:esm": "tsc --outDir ./dist/esm",
-    "build:cjs": "tsc --module commonjs --outDir ./dist/cjs",
+    "build:cjs": "tsc --module commonjs --moduleResolution node --outDir ./dist/cjs",
     "watch": "concurrently \"pnpm build:esm -w\" \"pnpm build:cjs -w\"",
     "build": "pnpm clean && pnpm build:esm && pnpm build:cjs"
   },

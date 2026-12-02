@@ -5,7 +5,9 @@
     "outDir": "./dist/esm",
     "emitDeclarationOnly": false,
     "sourceMap": true,
-    "jsx": "preserve"
+    "jsx": "preserve",
+    "module": "preserve",
+    "moduleResolution": "bundler"
   },
   "extends": "../../tsconfig.json",
 
